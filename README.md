@@ -1,6 +1,5 @@
 ### Guide Questions (Student Reflection & Explanation)
 Students must answer the following:
-
 https://colab.research.google.com/drive/14x8paxDEco5-OTP3g6tsj8u5CXJzc2NK?usp=sharing
 
 1. Dataset Preparation
