@@ -3,15 +3,15 @@ Students must answer the following:
 https://colab.research.google.com/drive/14x8paxDEco5-OTP3g6tsj8u5CXJzc2NK?usp=sharing
 
 1. Dataset Preparation
-
 • How did you organize your dataset in Google Drive?
+
 I made one main folder, then I created folders for each plant. Each folder has the name of the plant like Abies nordmanniana, Araucaria heterophylla, and others. Every folder has around 250 images.
 
 • Why is folder structure important for TensorFlow image loading?
+
 Folder structure is important because TensorFlow uses the folder name as the label. This helps the model know what plant each image is.
 
 2. Model Training
-
 • What is the role of convolutional layers in image classification?
 Convolutional layers help the model see important parts of the image like shape, color, and pattern. This helps the model tell the difference between plants.
 
@@ -22,6 +22,9 @@ We split the data so the model can learn first (training) and then we test if it
 
 • What accuracy did your model achieve?
 My model got around (put your accuracy here, like 90%).
+
+<img width="1005" height="460" alt="image" src="https://github.com/user-attachments/assets/045fb27e-e0b8-4289-b20d-c1b3785435db" />
+
 
 • How did the number of images affect the model’s performance?
 Having 250 images per class helped the model learn better. More images means better accuracy.
