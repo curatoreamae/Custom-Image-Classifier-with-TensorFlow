@@ -1,6 +1,6 @@
 ### Guide Questions (Student Reflection & Explanation)
 Students must answer the following:
-https://colab.research.google.com/drive/14x8paxDEco5-OTP3g6tsj8u5CXJzc2NK?usp=sharing
+https://colab.research.google.com/drive/1NR5IR1jQBeGUnVhkzOAdgEdv6_fcDdWc?usp=sharing
 
 1. Dataset Preparation
 • How did you organize your dataset in Google Drive?
